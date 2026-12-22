@@ -18,11 +18,11 @@ repositories {
 
 ```groovy
 dependencies {
-    implementation 'com.github.Zyla-Labs:commodities-api-java-client:0.1.0'
+    implementation 'com.github.Zyla-Labs:commodities-java-sdk:v0.1.1'
 }
 ```
 
-Usa tu organización/repositorio real en GitHub y el tag `0.1.0` (o similar).
+El artefacto se publica en JitPack: https://jitpack.io/#Zyla-Labs/commodities-java-sdk/v0.1.1
 
 ## Usage
 
